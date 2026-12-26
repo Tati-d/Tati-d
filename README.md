@@ -1,6 +1,6 @@
 # Tetiana Diachek · Web & Mobile App Developer
 
-I build websites, mobile apps and the systems behind them — booking platforms, Stripe payments, Telegram bots, iOS/Android apps. I work together with an experienced developer, so clients get a complete product, not just a piece of one.
+I build websites, mobile apps and the systems behind them — booking platforms, Stripe payments, Telegram bots, iOS/Android apps.
 
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![Expo](https://img.shields.io/badge/Expo-000020?style=flat&logo=expo&logoColor=white)
@@ -27,7 +27,7 @@ I build websites, mobile apps and the systems behind them — booking platforms,
 
 **A beading pattern design app, live on the App Store, Google Play and the web in 9 languages.**
 
-What I did: designed and built the app end to end — Peyote, Brick, Loom, Triangle and earring stitches, 3D preview, colour palettes and bead inventory, a community pattern library, cross-device sync and a Pro subscription.
+What I did: led the app from idea to store release — Peyote, Brick, Loom, Triangle and earring stitches, 3D preview, colour palettes and bead inventory, a community pattern library, cross-device sync and a Pro subscription.
 
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![Expo](https://img.shields.io/badge/Expo-000020?style=flat&logo=expo&logoColor=white)
@@ -56,15 +56,33 @@ What I did: built the sales page and the payment flow — a Stripe payment trigg
 
 <!-- screenshot -->
 
+### Anastasiia Kostenko — [anastasiiakostenko-deutsch.com](https://anastasiiakostenko-deutsch.com)
+
+**Website for a German teacher that sells workshops, recordings and lessons.**
+
+What I did: built the site and the sales flow — prices change automatically by date, Stripe takes the payment and issues the invoice, and each buyer gets a personal one-time link to a private Telegram channel. Lesson requests come in through a short questionnaire.
+
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat&logo=stripe&logoColor=white)
+![Telegram](https://img.shields.io/badge/Telegram_Bots-26A5E4?style=flat&logo=telegram&logoColor=white)
+
+<!-- screenshot -->
+
 > Client code is private — happy to walk you through the architecture on a call.
 
 ---
 
 ## Background
 
-14 years in telecoms — customer support, then account management, then business analysis — and an MSc in Computer Science.
+**Clients first, then code.** I spent 14 years in international telecoms, most of them looking after clients: building relationships, negotiating, solving problems and keeping partnerships growing.
 
-**I start from the business process, then build.**
+- **Led people** — grew and managed a team of 35, from hiring to training.
+- **Improved how the company worked** — introduced a ticket and troubleshooting system and optimised routing.
+- **Launched new products** — SMS and a call centre platform.
+- **Translated between business and developers** — as a business analyst, turned client needs into clear specifications and trained clients to use the product.
+
+What that means for you: I listen first, explain things in plain language, and stay in touch after launch.
+
+MSc in Computer Science.
 
 ---
 
