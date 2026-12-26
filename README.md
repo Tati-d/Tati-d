@@ -60,12 +60,6 @@ What I did: built the sales page and the payment flow — a Stripe payment trigg
 
 ---
 
-## Open-source demo
-
-**[stripe-telegram-paid-access](https://github.com/Tati-d/stripe-telegram-paid-access)** — a ready-to-deploy template that sells access to a private Telegram channel through Stripe: checkout, invite, renewal and removal, fully automated. TypeScript, tested, Docker-ready.
-
----
-
 ## Background
 
 14 years in telecoms — customer support, then account management, then business analysis — and an MSc in Computer Science.
