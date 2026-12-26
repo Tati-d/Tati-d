@@ -56,17 +56,6 @@ What I did: built a course page that sells around the clock — students choose 
 
 <!-- screenshot -->
 
-### Anastasiia Kostenko — [anastasiiakostenko-deutsch.com](https://anastasiiakostenko-deutsch.com)
-
-**Website for a German teacher that sells workshops, recordings and lessons.**
-
-What I did: built the site and online sales — workshops, recordings and lessons in one place, so students pay online and get started, and the teacher has time to teach.
-
-![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat&logo=stripe&logoColor=white)
-![Telegram](https://img.shields.io/badge/Telegram_Bots-26A5E4?style=flat&logo=telegram&logoColor=white)
-
-<!-- screenshot -->
-
 > Client code is private — happy to walk you through the architecture on a call.
 
 ---
