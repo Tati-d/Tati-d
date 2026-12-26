@@ -25,7 +25,7 @@ I build websites, mobile apps and the systems behind them — booking platforms,
 
 ### Beadium — [beadium.com](https://beadium.com)
 
-**A beading pattern design app, live on the App Store, Google Play and the web in 9 languages.**
+**A beading pattern design app, live on the App Store, Google Play and the web in 14 languages.**
 
 What I did: led the app from idea to store release — Peyote, Brick, Loom, Triangle and earring stitches, 3D preview, colour palettes and bead inventory, a community pattern library, cross-device sync and a Pro subscription.
 
