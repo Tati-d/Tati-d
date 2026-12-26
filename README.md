@@ -14,8 +14,8 @@ I build websites, mobile apps and the systems behind them — booking platforms,
 ## What I build
 
 - **Booking systems with an admin panel** — classes, schedules, tickets and bookings, managed by you, with no third-party booking fees.
-- **Sales pages with Stripe payments** — one-time purchases and subscriptions, receipts, webhooks wired to the rest of your business.
-- **Telegram bots that sell access** — a payment grants access to a private channel or group, and the bot removes members when access ends.
+- **Sales pages with Stripe payments** — one-time purchases and subscriptions, receipts and invoices.
+- **Telegram bots** — bots that sell, teach, take requests and keep you posted.
 - **iOS and Android apps** — React Native / Expo, from first prototype to App Store and Google Play release.
 - **Automations** — n8n workflows, API integrations and AI steps that take repetitive work off your plate.
 
@@ -47,9 +47,9 @@ What I did: built the public site and the admin panel the studio runs on — cla
 
 ### Liza Kovalova — [lizakovalova.com](https://lizakovalova.com)
 
-**Course sales page with automated access to a private Telegram channel.**
+**Sales page for online stretching courses.**
 
-What I did: built the sales page and the payment flow — a Stripe payment triggers a Telegram bot that adds the buyer to a private channel and removes them when their access ends.
+What I did: built a course page that sells around the clock — students choose a course, pay and start training without waiting for a reply.
 
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat&logo=stripe&logoColor=white)
 ![Telegram](https://img.shields.io/badge/Telegram_Bots-26A5E4?style=flat&logo=telegram&logoColor=white)
@@ -60,7 +60,7 @@ What I did: built the sales page and the payment flow — a Stripe payment trigg
 
 **Website for a German teacher that sells workshops, recordings and lessons.**
 
-What I did: built the site and the sales flow — prices change automatically by date, Stripe takes the payment and issues the invoice, and each buyer gets a personal one-time link to a private Telegram channel. Lesson requests come in through a short questionnaire.
+What I did: built the site and online sales — workshops, recordings and lessons in one place, so students pay online and get started, and the teacher has time to teach.
 
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat&logo=stripe&logoColor=white)
 ![Telegram](https://img.shields.io/badge/Telegram_Bots-26A5E4?style=flat&logo=telegram&logoColor=white)
